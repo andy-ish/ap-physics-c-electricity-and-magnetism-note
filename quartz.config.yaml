@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: andy-ish.github.io/ap-physics-c-electricity-and-magnetism-note
+  baseUrl: physics.isnons.top
   ignorePatterns:
     - private
     - templates
