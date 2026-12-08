@@ -44,6 +44,14 @@ jobs:
         run: npx quartz plugin install
       - name: Build Quartz
         run: npx quartz build
+      - name: Copy Google Search Console verification file
+        env:
+          GOOGLE_SEARCH_CONSOLE_VERIFICATION_FILE: ${{ secrets.GOOGLE_SEARCH_CONSOLE_VERIFICATION_FILE }}
+        run: |
+          if [ -n "$GOOGLE_SEARCH_CONSOLE_VERIFICATION_FILE" ]; then
+            verification_file="${GOOGLE_SEARCH_CONSOLE_VERIFICATION_FILE##*/}"
+            cp -- "content/$verification_file" public/
+          fi
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
