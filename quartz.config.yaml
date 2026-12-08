@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: AP Physics C E&M
+  pageTitle: 少家军物理笔记
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
